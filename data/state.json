@@ -182,7 +182,7 @@
         "1": "2025-11-06"
       },
       "status": "Returning Series",
-      "vote_average": 7.926
+      "vote_average": 7.924
     },
     "tv:82856": {
       "first_air_date": "2019-11-12",
@@ -273,7 +273,7 @@
         "3": "2026-11-11"
       },
       "status": "Returning Series",
-      "vote_average": 7.223
+      "vote_average": 7.2
     },
     "tv:93740": {
       "first_air_date": "2021-09-23",
@@ -352,7 +352,7 @@
         "3": null
       },
       "status": "Returning Series",
-      "vote_average": 8.386
+      "vote_average": 8.385
     },
     "tv:97546": {
       "first_air_date": "2020-08-14",
@@ -409,7 +409,7 @@
         "4": "2026-08-04"
       },
       "status": "Returning Series",
-      "vote_average": 8.367
+      "vote_average": 8.366
     }
   }
 }
